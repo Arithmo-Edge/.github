@@ -18,7 +18,7 @@
 
   <br />
 
-  <img src="https://images.pexels.com/photos/7130560/pexels-photo-7130560.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Arithmo Edge Abstract Mathematical Topology Banner" width="100%" style="border-radius: 12px; max-height: 320px; object-fit: cover;" />
+  <img src="https://rayaantasnim.github.io/Arithmo-Gallery/Assets/Images/The%20Obsidian%20Olympiad%20Auditorium.jpg?auto=compress&cs=tinysrgb&w=1600" alt="Arithmo Edge Abstract Mathematical Topology Banner" width="100%" style="border-radius: 12px; max-height: 320px; object-fit: cover;" />
 
   <br />
 
